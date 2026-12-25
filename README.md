@@ -4,6 +4,8 @@
 
 ## 👉 Use SwiftPDF free: https://swiftpdf-tools-242.pages.dev/
 
+
+
 SwiftPDF is a free, private PDF workspace with **36 tools that run entirely in your browser**. Your files are never uploaded to a server, there is no account to create, and there are no daily or hourly limits, trials, or watermarks.
 
 ## Why SwiftPDF?
@@ -39,3 +41,8 @@ Open https://swiftpdf-tools-242.pages.dev/ , drop a PDF, pick a tool, and downlo
 ---
 
 Made by the SwiftPDF maker (GitHub: @brito-dev-pdf). Feedback and issues are welcome in this repository.
+
+## Compress PDF
+
+Maker disclosure: I make SwiftPDF. Compress a PDF free in your browser (no upload, no sign-up): https://swiftpdf-tools-242.pages.dev/compress-pdf/
+
